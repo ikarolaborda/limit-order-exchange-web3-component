@@ -49,10 +49,6 @@ func (k *KeyStore) Lock(address common.Address) error {
 	return k.ks.Lock(address)
 }
 
-func (k *KeyStore) SignTx(account accounts.Account, tx interface{}, chainID interface{}) (interface{}, error) {
-	return k.ks.SignTx(account, tx.(*interface{}), chainID.(*interface{}))
-}
-
 func (k *KeyStore) Accounts() []accounts.Account {
 	return k.ks.Accounts()
 }
